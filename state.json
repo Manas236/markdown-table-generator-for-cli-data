@@ -1,0 +1,52 @@
+{
+  "version": 7,
+  "files": {
+    "cli.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "data_loaders.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "table_formatter.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "json_parser.py": {
+      "name": "json_parser.py",
+      "module": "data",
+      "status": "completed",
+      "dependencies": [],
+      "failures": 1
+    },
+    "column_config.py": {
+      "name": "column_config.py",
+      "module": "core",
+      "status": "completed",
+      "dependencies": [],
+      "failures": 1
+    },
+    "csv_parser.py": {
+      "name": "csv_parser.py",
+      "module": "data",
+      "status": "completed",
+      "dependencies": [],
+      "failures": 1
+    },
+    "output_handler.py": {
+      "name": "output_handler.py",
+      "module": "cli",
+      "status": "completed",
+      "dependencies": [],
+      "failures": 1
+    }
+  },
+  "last_updated": "2026-06-03T13:43:21.245947"
+}
